@@ -1,0 +1,4 @@
+# Railway uses Nixpacks to build the app. We need ffmpeg available at runtime
+# so yt-dlp can extract audio.
+[phases.setup]
+aptPkgs = ["ffmpeg"]
